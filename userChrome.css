@@ -81,9 +81,29 @@ menuitem[badge]::after,
 #navigator-toolbox {
   display: flex !important;
   flex-direction: row !important;
+  flex-wrap: wrap !important; 
   align-items: center !important;
 }
 
+#TabsToolbar {
+  flex: 1 1 0 !important; 
+  min-width: 0 !important;
+}
+
+#nav-bar {
+  flex: 0 0 53% !important;
+  min-width: 0 !important;
+}
+
+/* Row 2: bookmarks bar */
+#PersonalToolbar,
+#notifications-toolbar {
+  flex: 0 0 100% !important;
+  min-width: 0 !important;
+}
+#toolbar-menubar:not([inactive]) {
+  flex: 0 0 100% !important;
+}
 
 /* ==========================================================================
    TOP BAR
@@ -212,3 +232,10 @@ menuitem {
 }
 
 #tabbrowser-tabpanels { overflow: hidden; }
+
+#statuspanel-label, split-view-footer {
+  background-color: var(--overlay)!important;
+  border-color: transparent!important;
+  color: var(--text-dim)!important;
+  text-shadow: none;
+}
